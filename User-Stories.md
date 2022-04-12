@@ -21,6 +21,9 @@
         * Description of business 
         * List of checkboxes for services offered:
             * Women's Haircuts
+            * Hair Coloring 
+            * Makeup
+            * Hair Styling  
             * Men's Haircuts
             * Nails
             * Spa
