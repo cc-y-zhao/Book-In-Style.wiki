@@ -11,8 +11,8 @@ Book-In-Style allows users to discover local businesses offering beauty-related 
 ## 4. Businesses
 * Business owners can list their business, edit their listing, as well as delete their listing
 ## 5. Reviews
-* Businesses can choose whether or not they want to enable their customers to leave reviews 
-* Customers may create, update, and delete reviews for a business (if the business decides to enable reviews)
+* Customers may create, update, and delete reviews for a business 
+* Only customers who have previously booked with the business may leave a review
 ## 6. Favorites
 * Customers may "favorite" certain businesses for easier access in the future
 ## 7. Production README
