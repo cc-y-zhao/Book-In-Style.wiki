@@ -20,6 +20,7 @@
 | phone          | int       | not null              |
 | address        | varchar   | not null              |
 | website        | varchar   |                       |
+| capacity       | int       | not null               |
 
 ## Bookings
 | column name    | data type | details               |
