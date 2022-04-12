@@ -4,7 +4,8 @@ state: {
     session: {},
     businesses: {},
     listings: {},
-    bookings: {},
+    bookings_customer: {},
+    bookings_business: {},
     reviews: {},
     favorites : {},
 }
