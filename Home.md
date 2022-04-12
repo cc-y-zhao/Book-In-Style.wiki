@@ -1,1 +1,1 @@
-Welcome to the Book-In-Style wiki!
+Welcome to the Book-In-Style wiki! Book-In-Style allows users to discover local businesses offering beauty-related services. Users can book haircuts, manicures, facials - you name it! When it comes to everything beauty, Book-In-Style has got you covered. 
