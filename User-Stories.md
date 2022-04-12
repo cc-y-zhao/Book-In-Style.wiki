@@ -13,6 +13,7 @@
 * Upon clicking the "Create an Account" link, a modal will show, with the option to create an account or sign in. The sign up form will ask users to provide the following: 
     * First and last name (error message will render if fields are empty)
     * Email address (error messages will render if fields are empty or email is invalid)
+    * Phone (error messages will render if fields are empty or phone is invalid)
     * Password (error message will render if password is not at least 6 characters long)
     * Confirm Password (error message will render if this field does not match the 'Password' field
     * Checkbox indicating whether or not the user is a business owner and wants to list their business
@@ -36,7 +37,7 @@ If users do not have an account and do not want to create an account, they can l
     * Name of business (error message will render if field is empty)
     * Address of business (error message will render if field is empty)
     * Description of business (error message will render if field is empty)
-    * List of checkboxes for services offered (error message will render if form submitted without at least one box checked):
+    * List of checkboxes for services offered and adjacent input field for price (error message will render if form submitted without at least one box checked):
         * Women's Haircuts
         * Hair Coloring 
         * Makeup
