@@ -86,6 +86,7 @@
 
 ***
 ## Database Diagram
-<img width="849" alt="Screen Shot 2022-04-12 at 12 12 21 AM" src="https://user-images.githubusercontent.com/89670029/162902116-1469bfc5-aa1f-4f3e-b051-99d208b37045.png">
+<img width="816" alt="Screen Shot 2022-04-12 at 10 42 26 AM" src="https://user-images.githubusercontent.com/89670029/163022260-9f0f2045-e7e5-4f6c-ae27-8323a4eb08cc.png">
+
 
 
