@@ -29,7 +29,7 @@
 | id             | integer   | not null, primary key |
 | business_id    | integer   | not null, references Business (business.id)|
 | service_id     | integer   | not null, references Service (service.id)|
-| date_time      | datetime  | not null, primary key |
+| date_time      | datetime  | not null              |
 
 ## Languages
 | column name    | data type | details               |
