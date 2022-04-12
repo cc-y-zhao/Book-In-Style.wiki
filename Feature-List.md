@@ -14,7 +14,9 @@ Book-In-Style allows users to discover local businesses offering beauty-related 
 ## 5. Reviews
 * Businesses can choose whether or not they want to enable their customers to leave reviews 
 * Customers may create, update, and delete reviews for a business (if the business decides to enable reviews)
-## 8. Production README
+## 6. Favorites
+* Customers may "favorite" certain businesses for easier access in the future
+## 7. Production README
 * Brief explanation of what the app is and does.
 * How to start development environment
 * Technologies used
