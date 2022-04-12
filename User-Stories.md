@@ -12,6 +12,14 @@
         * The sign in form will ask for a valid email and password
         * Error messages will render if user inputs blank field and / or inputted credentials are incorrect
     * Upon clicking the "Create an Account" link, a modal will show, with the option to create an account or sign in
+    * The sign up form will ask users to provide the following: 
+        * First and last name (error message will render if fields are empty)
+        * Email address (error messages will render if fields are empty or email is invalid)
+        * Password (error message will render if password is not at least 6 characters long)
+        * Confirm Password (error message will render if this field does not match the 'Password' field
+
+
+
 * The sign in form will ask for a valid email and password
 * Error messages will render if:
     * user inputs blank field
