@@ -73,3 +73,9 @@ If users do not have an account and do not want to create an account, they can l
 * On each business's page, there will be a "Reviews" section at the bottom
 * If customers have previously booked with the business, then they will be able to leave a review
 * Once a customer leaves a review, they will see their review rendered on the page along with an "Edit" button next to it, allowing them to edit or delete the review 
+
+## Favorites
+
+* On each business's page, there will be a heart symbol at a top (outlined in red but filled with white)
+* When customers click on the heart symbol, the symbol will fill in with a red color, and that business will show up in their "Favorites" tab 
+* To un-favorite a business, customers can go to their "Favorites" tab and click "Remove", or they can go to the business' page and click on the heart symbol, which will render from red-filled to white-filled
