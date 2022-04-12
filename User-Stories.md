@@ -67,3 +67,9 @@ If users do not have an account and do not want to create an account, they can l
 * On each business's page, there will be a calendar of availability
 * Customers can select open time slots and book appointments
 * Once an appointment has been made, customers can navigate to their "Appointments" navigation link, where they will be able to edit or delete appointments 
+
+## Reviews
+
+* On each business's page, there will be a "Reviews" section at the bottom
+* If customers have previously booked with the business, then they will be able to leave a review
+* Once a customer leaves a review, they will see their review rendered on the page along with an "Edit" button next to it, allowing them to edit or delete the review 
