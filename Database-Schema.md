@@ -20,7 +20,6 @@
 | owner_id       | integer   | not null, references User (user.id)|
 | name           | varchar   | not null, primary key |
 | description    | text      | not null              |
-| rating         | integer   |                       |
 
 ## Bookings
 | column name    | data type | details               |
