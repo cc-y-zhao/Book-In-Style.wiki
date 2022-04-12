@@ -9,8 +9,7 @@ Book-In-Style allows users to discover local businesses offering beauty-related 
 ## 3. Bookings
 * Users are able to create, edit, and delete bookings for services (haircuts, manicures, facials, etc.) 
 ## 4. Businesses
-* Business owners can list their business on Book-In-Style, edit their listing, as well as delete their listing
-* Businesses can choose to have bookings made through specific employees, or through the business as a whole
+* Business owners can list their business, edit their listing, as well as delete their listing
 ## 5. Reviews
 * Businesses can choose whether or not they want to enable their customers to leave reviews 
 * Customers may create, update, and delete reviews for a business (if the business decides to enable reviews)
