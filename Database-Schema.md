@@ -32,6 +32,13 @@
 | service_id     | integer   | not null, references Service (service.id)|
 | date_time      | datetime  | not null, primary key |
 
+## Services
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | not null, primary key |
+| name           | varchar   | not null              |
+| price          | integer   | not null              |
+
 ## Images
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
