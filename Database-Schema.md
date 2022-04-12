@@ -29,12 +29,31 @@
 | service_id     | integer   | not null, references Service (service.id)|
 | date_time      | datetime  | not null, primary key |
 
+## Languages
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | not null, primary key |
+| name           | varchar   |                       |
+
+## Business_Languages (join table)
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| business_id    | integer   | not null, references Business (business.id)|
+| language_id    | integer   | not null, references Language (language.id)|
+
+
 ## Services
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
 | name           | varchar   | not null              |
 | price          | integer   | not null              |
+
+## Business_Services (join table)
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| business_id    | integer   | not null, references Business (business.id)|
+| service_id     | integer   | not null, references Service (service.id)|
 
 ## Images
 | column name    | data type | details               |
