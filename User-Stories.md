@@ -56,8 +56,14 @@ If users do not have an account and do not want to create an account, they can l
     * Spa
 * On the business listing's page, next to "Services", only business owners will be able to see an "Edit" link, which will allow them to edit or delete their services 
 
-## Services
+## Languages
 
 * Upon completing filling out their services offered, business owners will see a "Next" button on the page, which will bring them to the next page 
 * The next page will contain a list of languages with checkboxes
 * On the business listing's page, next to "Languages", only business owners will be able to see an "Edit" link, which will allow them to edit which languages they speak
+
+## Bookings
+
+* On each business's page, there will be a calendar of availability
+* Customers can select open time slots and book appointments
+* Once an appointment has been made, customers can navigate to their "Appointments" navigation link, where they will be able to edit or delete appointments 
