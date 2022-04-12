@@ -5,7 +5,6 @@
 * Only logged in users will be able to book services, leave reviews, and "favorite" businesses 
 
 ## Sign In / Create an Account
-  Signed in users will have access to all app functionalities
 
 * Landing page will show two links: "Sign In" and "Create an Account"
 * Upon clicking the "Sign In" link, a modal will show with the option to sign in or create an account 
