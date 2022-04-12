@@ -55,6 +55,7 @@
 | user_id        | integer   | not null, references User (user.id)|
 | business_id    | integer   | not null, references Business (business.id)|
 | rating         | integer   | not null              |
+| review         | text      | not null              |
 | img_url        | integer   |                       |
 
 
