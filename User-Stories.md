@@ -39,46 +39,9 @@ If users do not have an account and do not want to create an account, they can l
     * List of checkboxes for services offered (error message will render if form submitted without at least one box checked):
         * Women's Haircuts
         * Hair Coloring 
-            * Makeup
-            * Hair Styling  
-            * Men's Haircuts
-            * Nails
-            * Waxing
-            * Spa
-
-## Search
-Users will be able to search for other users using a search bar
-* Signed in users can access the search bar at the top of the screen to search for users that they can message
-* The search bar will dynamically render on every character that is typed into the search bar to show a list of people whose name matches the search criteria
-* The search bar will be available at all times on the top of the page, as well as on the search users page to add to Channels and Direct Messages "Search Users" page
-
-## Channels
-Under the "Channels" section in the navigation bar...
-* Signed in users can create named channels by clicking the "Add Channel" button on the left-hand navigation bar
-    * A "+" icon will appear upon hovering the "Channels" text on the navigation bar, which will also allow users to create a channel
-* Upon clicking the "Add Channel" button, a modal will render, prompting users to provide a title and optional description for their channel
-    * The "Create" button will be grayed out until the title is not empty
-    * The "Create" button will turn green when the title is provided
-* Upon creating the channel, channel owners can see an "Edit" button that will show a modal where they can edit the channel name or delete the channel entirely
-* Channel members can view messages posted by other channel members
-* (BONUS) Channel members can add other users to channels through the "Search Users" page, but only channel owners can remove channel members
-* (BONUS) Channel members have the option to leave channels
-
-## Direct Messages (Between Two Users)
-Under the "Direct messages" section in the navigation bar...
-* Signed in users can click the "Add teammates" button on the left-hand navigation bar to create a direct message
-    * A "+" button will appear upon hovering the "Direct messages" text on the navigation bar, which will also allow users to create a direct message
-    * Upon clicking either button, a menu will open and prompt users to select either "Direct message" or "Group message"
-* Upon clicking the button, users are directed to the "Search Users" page where they can search through a list of users to message
-    * Upon clicking a name, users will be redirected to the chat room with that person
-* Direct messages are exclusive to the two users (users cannot add other users to a direct message exchange)
-
-## Teams/Multi-person DM (BONUS)
-Under the "Direct messages" section in the navigation bar...
-* Signed in users can click the "Add teammates" button on the left-hand navigation bar to create a team chat (unlike channels, these groups are unnamed and do not have an owner)
-    * A "+" button will appear upon hovering the "Direct messages" text on the navigation bar, which will also allow users to create a team chat
-    * Upon clicking either button, a menu will open and prompt users to select either "Direct message" or "Team message"
-* Upon clicking the button, users are directed to the "Search Users" page where they can add users to the team chat
-    * The list of people will have checkboxes next to their names
-        * After checking all the people that the user wants in their team chat, they can click the "Create" button to create chat room
-* (BONUS) Users within a team can add other users 
+        * Makeup
+        * Hair Styling  
+        * Men's Haircuts
+        * Nails
+        * Waxing
+        * Spa
