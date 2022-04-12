@@ -19,8 +19,9 @@
 | description    | text      | not null              |
 | phone          | int       | not null              |
 | address        | varchar   | not null              |
+| capacity       | int       | not null              |
 | website        | varchar   |                       |
-| capacity       | int       | not null               |
+
 
 ## Bookings
 | column name    | data type | details               |
