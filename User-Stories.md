@@ -33,12 +33,12 @@ If users do not have an account and do not want to create an account, they can l
 ## Businesses
 
 * Business owners will see a "List Business" link on the home page. Upon clicking this link, a form will render with the following fields:
-        * Name of business (error message will render if field is empty)
-        * Address of business (error message will render if field is empty)
-        * Description of business (error message will render if field is empty)
-        * List of checkboxes for services offered (error message will render if form submitted without at least one box checked):
-            * Women's Haircuts
-            * Hair Coloring 
+    * Name of business (error message will render if field is empty)
+    * Address of business (error message will render if field is empty)
+    * Description of business (error message will render if field is empty)
+    * List of checkboxes for services offered (error message will render if form submitted without at least one box checked):
+        * Women's Haircuts
+        * Hair Coloring 
             * Makeup
             * Hair Styling  
             * Men's Haircuts
