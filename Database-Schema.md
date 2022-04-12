@@ -9,6 +9,7 @@
 | hashedPassword | varchar   | not null              |
 | business_owner | boolean   | not null              |
 | is_entity      | boolean   |                       |
+| business_id    | integer   |                       |
 | image_Url      | varchar   |                       |
 
 ## Businesses
