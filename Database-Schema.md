@@ -10,7 +10,6 @@
 | business_owner | boolean   | not null              |
 | business_id    | integer   |                       |
 | is_entity      | boolean   |                       |
-| rating         | integer   |                       |
 | image_Url      | varchar   |                       |
 
 ## Businesses
