@@ -20,7 +20,7 @@ user: {
     messages: [{}, {}, {}, ...]
 }
 ```
-## Channels
+## Businesses
 ```
 --> state.channels
 channels: {
@@ -66,7 +66,7 @@ messages = [
 ]
 
 ```
-## Search
+## Bookings
 ```
 --> state.search
 search: {
@@ -94,7 +94,18 @@ users_results: [
 // for future implementation of search for channels
 
 ```
-## Modals
+## Reviews
+```
+--> state.modals
+modals: {
+    currentModal: {}
+    modalMount: {},
+    searchModalMount: {},
+    modalDisplay: Boolean,
+    searchDisplay: Boolean
+}
+```
+## Favorites
 ```
 --> state.modals
 modals: {
