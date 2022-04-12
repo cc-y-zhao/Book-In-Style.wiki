@@ -61,5 +61,5 @@
 
 ***
 ## Database Diagram
-![slackishdb](https://user-images.githubusercontent.com/89059894/162643727-db175fa6-6003-4998-896a-b89688b8bd2b.png)
+https://dbdiagram.io/d/62548d1f2514c979030ff732
 
