@@ -26,15 +26,6 @@
             * Spa
 
 
-
-
-* The sign in form will ask for a valid email and password
-* Error messages will render if:
-    * user inputs blank field
-    * inputted credentials are incorrect
-* The "Create an Account" form will ask for the following: 
-    * 
-* When users successfully enter valid credentials and click the "Log In" button, they will be redirected to the messaging area
 * Once signed in, users will see:
     * A profile button in the top right corner with an option to sign out
     * A navigation bar on the top that can be used to navigate through the following:
