@@ -4,19 +4,28 @@
 * All users (logged in or logged out) will be able to browse businesses 
 * Only logged in users will be able to book services, leave reviews, and "favorite" businesses 
 
-## Sign In
+## Sign In / Create an Account
   Signed in users will have access to all app functionalities
 
 * Landing page will show two links: "Sign In" and "Create an Account"
-    * Upon clicking the "Sign In" link, a modal will show with the option to sign in or create an account 
-        * The sign in form will ask for a valid email and password
-        * Error messages will render if user inputs blank field and / or inputted credentials are incorrect
-    * Upon clicking the "Create an Account" link, a modal will show, with the option to create an account or sign in
-    * The sign up form will ask users to provide the following: 
-        * First and last name (error message will render if fields are empty)
-        * Email address (error messages will render if fields are empty or email is invalid)
-        * Password (error message will render if password is not at least 6 characters long)
-        * Confirm Password (error message will render if this field does not match the 'Password' field
+* Upon clicking the "Sign In" link, a modal will show with the option to sign in or create an account 
+    * The sign in form will ask for a valid email and password
+    * Error messages will render if user inputs blank field and / or inputted credentials are incorrect
+* Upon clicking the "Create an Account" link, a modal will show, with the option to create an account or sign in. The sign up form will ask users to provide the following: 
+    * First and last name (error message will render if fields are empty)
+    * Email address (error messages will render if fields are empty or email is invalid)
+    * Password (error message will render if password is not at least 6 characters long)
+    * Confirm Password (error message will render if this field does not match the 'Password' field
+    * Checkbox indicating whether or not the user is a business owner and wants to list their business. If selected, more fields will show:
+        * Name of business 
+        * Address of business 
+        * Description of business 
+        * List of checkboxes for services offered:
+            * Women's Haircuts
+            * Men's Haircuts
+            * Nails
+            * Spa
+
 
 
 
