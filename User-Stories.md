@@ -14,6 +14,7 @@
     * First and last name (error message will render if fields are empty)
     * Email address (error messages will render if fields are empty or email is invalid)
     * Phone (error messages will render if fields are empty or phone is invalid)
+    * Optional image URL (error message will render if URL is invalid)
     * Password (error message will render if password is not at least 6 characters long)
     * Confirm Password (error message will render if this field does not match the 'Password' field
     * Checkbox indicating whether or not the user is a business owner and wants to list their business
