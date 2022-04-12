@@ -3,6 +3,7 @@
 state: {
     session: {},
     businesses: {},
+    listings: {},
     bookings: {},
     reviews: {},
     favorites : {},
@@ -23,10 +24,18 @@ user: {
 ```
 --> state.businesses
 businesses: {
+    businesses_list: [{}, {}, {}, ...]
     id: {},
     id: {},
     ...,
 }
+
+--> state.businesses.businesses_list
+businesses_list = [
+    {}, 
+    {}, 
+    ...
+]
 
 --> state.businesses[id]
 businesses[id] = {
@@ -40,20 +49,10 @@ businesses[id] = {
     bookings: [{}, {}, {}, ...]
 }
 
---> state.businesses[id].bookings //to map over in react
-bookings = [
-    {
-        user_id: Number,
-        channel_id: Number,
-        content: Text
-    },
-    ...
-]
-
 ```
 ## Bookings
 ```
---> state.search
+--> state.bookings
 search: {
     search_input: "",
     users_results: [{}, {}, {}, ...]
