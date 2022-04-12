@@ -2,9 +2,10 @@
 ```
 state: {
     session: {},
-    channels: {},
-    search: {},
-    modals: {}
+    businesses: {},
+    bookings: {},
+    reviews: {},
+    favorites : {},
 }
 ```
 ## Session
