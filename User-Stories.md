@@ -59,7 +59,7 @@ If users do not have an account and do not want to create an account, they can l
 
 ## Languages
 
-* Upon completing filling out their services offered, business owners will see a "Next" button on the page, which will bring them to the next page 
+* Upon filling out what services their business offers, business owners will see a "Next" button on the page, which will bring them to the next page 
 * The next page will contain a list of languages with checkboxes
 * On the business listing's page, next to "Languages", only business owners will be able to see an "Edit" link, which will allow them to edit which languages they speak
 
