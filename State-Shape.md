@@ -1,27 +1,3 @@
-```
-state = {
-
-    session: {
-        user: {}
-    },
-
-    businesses: {
-        business: {},
-    },
-
-    bookings: {
-        id:  { users: {}, messages: {}, all_messages: [] },
-        id:  { users: {}, messages: {}, all_messages: [] },
-        ...,
-        channel_list: [ {}, {}, {}, ... ],
-        dm_list: [ {}, {}, {}, ... ]
-    }
-
-}
-```
-
-***
-
 ## State
 ```
 state: {
