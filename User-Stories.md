@@ -38,6 +38,8 @@ If users do not have an account and do not want to create an account, they can l
     * Name of business (error message will render if field is empty)
     * Address of business (error message will render if field is empty)
     * Description of business (error message will render if field is empty)
+    * Phone (error message will render if field is empty or non-integers present)
+    * Website (optional: error message will render if field is empty or website is invalid)
 
 * List of checkboxes for services offered and adjacent input field for price (error message will render if form submitted without at least one box checked):
     * Women's Haircuts
