@@ -40,8 +40,12 @@ If users do not have an account and do not want to create an account, they can l
     * Description of business (error message will render if field is empty)
     * Phone (error message will render if field is empty or non-integers present)
     * Website (optional: error message will render if field is empty or website is invalid)
+* Once completed, business owners can view their listing. Only business owners will see an "Edit" link on their listing page. Upon clicking the "Edit" link, business owners will have the option to edit or delete their listing
 
-* List of checkboxes for services offered and adjacent input field for price (error message will render if form submitted without at least one box checked):
+## Services
+
+* Upon completing their business listing, business owners will see a "Next" button on the page, which will bring them to the next page 
+* The next page will contain a list of checkboxes for services offered and adjacent input field for prices (error message will render if form submitted without at least one box checked):
     * Women's Haircuts
     * Hair Coloring 
     * Makeup
@@ -50,3 +54,10 @@ If users do not have an account and do not want to create an account, they can l
     * Nails
     * Waxing
     * Spa
+* On the business listing's page, next to "Services", only business owners will be able to see an "Edit" link, which will allow them to edit or delete their services 
+
+## Services
+
+* Upon completing filling out their services offered, business owners will see a "Next" button on the page, which will bring them to the next page 
+* The next page will contain a list of languages with checkboxes
+* On the business listing's page, next to "Languages", only business owners will be able to see an "Edit" link, which will allow them to edit which languages they speak
