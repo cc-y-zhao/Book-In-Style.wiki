@@ -8,8 +8,6 @@
 | phone          | integer   | not null, unique      |
 | hashedPassword | varchar   | not null              |
 | business_owner | boolean   | not null              |
-| is_entity      | boolean   |                       |
-| business_id    | integer   |                       |
 | image_Url      | varchar   |                       |
 
 ## Businesses
@@ -27,7 +25,7 @@
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
-| user_id        | integer   | not null, references User (user.id)|
+| business_id    | integer   | not null, references Business (business.id)|
 | service_id     | integer   | not null, references Service (service.id)|
 | date_time      | datetime  | not null, primary key |
 
