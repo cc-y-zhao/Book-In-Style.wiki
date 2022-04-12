@@ -11,56 +11,41 @@ state: {
 ## Session
 ```
 user: {
-    channels: [{}, {}, {}, ...],
+    id: "",
     email: "",
     first_name: "",
-    id: Number,
-    image_url: "",
     last_name: "",
-    messages: [{}, {}, {}, ...]
+    phone: "",
+    image_url: "",
 }
 ```
 ## Businesses
 ```
---> state.channels
-channels: {
+--> state.businesses
+businesses: {
     id: {},
     id: {},
     ...,
 }
 
---> state.channels[id]
-channels[id] = {
+--> state.businesses[id]
+businesses[id] = {
+    owner_id: "",
+    name: "",
     description: "",
-    id: Number,
-    is_dm: Boolean,
-    messages: [{}, {}, {}, ...]
-    owner_id: Number,
-    time_created: "",
-    time_updated: "",
-    title: "",
-    users_ids: [],
-    users_in_channel: [{}, {}, {}, ...]
+    phone: "",
+    address: "",
+    capacity: "",
+    website: "",
+    bookings: [{}, {}, {}, ...]
 }
 
---> state.channels[id].messages //to map over in react
-all_messages = [
+--> state.businesses[id].bookings //to map over in react
+bookings = [
     {
         user_id: Number,
         channel_id: Number,
         content: Text
-    },
-    ...
-]
-
---> state.channels[id].users_in_channel
-messages = [
-    {
-        email: "",
-        first_name: "",
-        id: Number,
-        image_url: "",
-        last_name: ""
     },
     ...
 ]
