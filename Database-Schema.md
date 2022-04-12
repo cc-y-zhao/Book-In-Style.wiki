@@ -13,37 +13,49 @@
 | rating         | integer   |                       |
 | image_Url      | varchar   |                       |
 
-## Messages
+## Businesses
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | not null, primary key |
+| owner_id       | integer   | not null, references User (user.id)|
+| name           | varchar   | not null, primary key |
+| description    | text      | not null              |
+| rating         | integer   |                       |
+
+## Bookings
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
 | user_id        | integer   | not null, references User (user.id)|
-| channel_id     | integer   | not null, references Channel (channel.id)|
-| content        | text      | not null              |
+| service_id     | integer   | not null, references Service (service.id)|
+| date_time      | datetime  | not null, primary key |
 
-## Channels
+## Images
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
-| owner_id       | integer   | references User (user.id)|
-| title          | string    | not null              |
-| is_dm          | boolean   | not null              |
+| service_id     | integer   |                       |
+| business_id    | integer   | references Business (business.id)|
+| review_id      | integer   | references Review (review.id)|
+| name           | varchar   |                       |
 | description    | text      |                       |
+| img_url        | varchar   | not null              |
 
-## Channels_Users
+
+## Favorites
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| business_id    | integer   | references Business (business.id) |
+| user_id        | integer   | references User (user.id)|
+
+## Reviews
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
 | user_id        | integer   | not null, references User (user.id)|
-| channel_id     | integer   | not null, references Channel (channel.id)|
-
-## Notifications
-| column name    | data type | details               |
-|----------------|-----------|-----------------------|
-| id             | integer   | not null, primary key |
-| user_id        | integer   | not null, references User (user.id)|
-| channel_id     | integer   | not null, references Channel (channel.id)|
-| message_id     | integer   | not null, references Message (message.id)|
+| business_id    | integer   | not null, references Business (business.id)|
+| rating         | integer   | not null              |
+| img_url        | integer   |                       |
 
 
 ***
