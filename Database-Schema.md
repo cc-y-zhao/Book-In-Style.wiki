@@ -35,7 +35,7 @@
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
-| name           | varchar   |                       |
+| name           | varchar   | not null              |
 
 ## Business_Languages (join table)
 | column name    | data type | details               |
@@ -61,12 +61,13 @@
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
-| service_id     | integer   |                       |
+| img_url        | varchar   | not null              |
+| service_id     | integer   | references Service (service.id)|
 | business_id    | integer   | references Business (business.id)|
 | review_id      | integer   | references Review (review.id)|
 | name           | varchar   |                       |
 | description    | text      |                       |
-| img_url        | varchar   | not null              |
+
 
 
 ## Favorites
