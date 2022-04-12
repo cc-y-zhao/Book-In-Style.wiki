@@ -4,8 +4,7 @@ state: {
     session: {},
     businesses: {},
     listings: {},
-    bookings_customer: {},
-    bookings_business: {},
+    bookings: {},
     reviews: {},
     favorites : {},
 }
@@ -54,29 +53,26 @@ businesses[id] = {
 ## Bookings
 ```
 --> state.bookings
-search: {
-    search_input: "",
-    users_results: [{}, {}, {}, ...]
+bookings: {
+    bookings_list: [],
+    bookings_by_business: {}
+    id: {},
+    id: {}, 
 }
 
---> state.search.users_reults
-users_results: [
-    {
-        channels: [{}, {}, {}, ...]
-        email: "",
-        first_name: "",
-        id: Number,
-        image_url: "",
-        last_name: ""
-        messages: [{}, {}, {}, ...]
-    }
+--> state.bookings.bookings_list
+bookings_list: [
+    {},
+    {}, 
+    ...
 ]
 
---> state.search.messages
-// for future implementation of search for messages
-
---> state.search.channels
-// for future implementation of search for channels
+--> state.bookings.bookings_by_business
+bookings_by_business: {
+        business_id: { },
+        business_id: { },
+        business_id: { },
+}
 
 ```
 ## Reviews
