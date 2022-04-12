@@ -1,4 +1,4 @@
-Slack-ish, inspired by Slack, is a place where users can direct message one another as well as create channels based on shared interests and/or teams. 
+Book-In-Style allows users to discover local businesses offering beauty-related services. Users can book haircuts, manicures, facials - you name it! When it comes to everything beauty, Book-In-Style has got you covered. 
 
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
