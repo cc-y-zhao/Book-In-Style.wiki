@@ -61,5 +61,6 @@
 
 ***
 ## Database Diagram
-https://dbdiagram.io/d/62548d1f2514c979030ff732
+<img width="849" alt="Screen Shot 2022-04-12 at 12 12 21 AM" src="https://user-images.githubusercontent.com/89670029/162902116-1469bfc5-aa1f-4f3e-b051-99d208b37045.png">
+
 
