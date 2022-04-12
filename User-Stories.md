@@ -1,5 +1,4 @@
 ## Overview
-  This is the page that users see prior to signing in
 
 * The landing page will feature local businesses offering their services
 * All users (logged in or logged out) will be able to browse businesses 
@@ -9,12 +8,16 @@
   Signed in users will have access to all app functionalities
 
 * Landing page will show two links: "Sign In" and "Create an Account"
-    * Upon clicking the "Sign In" link, a modal will show, with the option to sign in or create an account 
+    * Upon clicking the "Sign In" link, a modal will show with the option to sign in or create an account 
+        * The sign in form will ask for a valid email and password
+        * Error messages will render if user inputs blank field and / or inputted credentials are incorrect
     * Upon clicking the "Create an Account" link, a modal will show, with the option to create an account or sign in
 * The sign in form will ask for a valid email and password
 * Error messages will render if:
     * user inputs blank field
     * inputted credentials are incorrect
+* The "Create an Account" form will ask for the following: 
+    * 
 * When users successfully enter valid credentials and click the "Log In" button, they will be redirected to the messaging area
 * Once signed in, users will see:
     * A profile button in the top right corner with an option to sign out
