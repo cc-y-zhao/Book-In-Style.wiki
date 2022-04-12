@@ -20,6 +20,9 @@
 | owner_id       | integer   | not null, references User (user.id)|
 | name           | varchar   | not null, primary key |
 | description    | text      | not null              |
+| phone          | int       | not null              |
+| address        | varchar   | not null              |
+| website        | varchar   |                       |
 
 ## Bookings
 | column name    | data type | details               |
