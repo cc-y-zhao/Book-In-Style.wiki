@@ -16,38 +16,26 @@
     * Password (error message will render if password is not at least 6 characters long)
     * Confirm Password (error message will render if this field does not match the 'Password' field
     * Checkbox indicating whether or not the user is a business owner and wants to list their business. If selected, more fields will show:
-        * Name of business 
-        * Address of business 
-        * Description of business 
-        * List of checkboxes for services offered:
+        * Name of business (error message will render if field is empty)
+        * Address of business (error message will render if field is empty)
+        * Description of business (error message will render if field is empty)
+        * List of checkboxes for services offered (error message will render if form submitted without at least one box checked):
             * Women's Haircuts
             * Hair Coloring 
             * Makeup
             * Hair Styling  
             * Men's Haircuts
             * Nails
+            * Waxing
             * Spa
-
-
+    * Once a user successfully creates an account, they will be signed in and redirected to the home page 
 * Once signed in, users will see:
     * A profile button in the top right corner with an option to sign out
     * A navigation bar on the top that can be used to navigate through the following:
         * Bookings
         * Reviews
         * Favorites
-
-
-## Sign Up
-  Unregistered users can sign up via a sign up form
-* Once the user navigates to the sign up form, there will be a link ("Already have an account?") that will lead them back to the sign in form
-* Sign up acceptance criteria includes:
-    * A valid email address that includes '@' and '.' with no spaces
-    * A first name
-    * A last name
-    * A password that has at least 6 characters
-    * The confirm password field must match the first password field
-* If any sign up acceptance criteria is not met, errors will display, and the form is then re-rendered with the user's filled fields to edit. 
-* After fulfilling acceptance criteria and clicking the "Sign Up" button, an account is created and the user is signed in with created credentials 
+        * My Business (only business owners will see this)
 
 ## Demo User
 If users do not have an account and do not want to create an account, they can log in as a demo user to explore the site's functionality 
