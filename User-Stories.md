@@ -40,6 +40,7 @@ If users do not have an account and do not want to create an account, they can l
     * Description of business (error message will render if field is empty)
     * Phone (error message will render if field is empty or non-integers present)
     * Website (optional: error message will render if field is empty or website is invalid)
+    * Capacity (starting from 1 - how many customers they can service per hour)
 * Once completed, business owners can view their listing. Only business owners will see an "Edit" link on their listing page. Upon clicking the "Edit" link, business owners will have the option to edit or delete their listing
 
 ## Services
