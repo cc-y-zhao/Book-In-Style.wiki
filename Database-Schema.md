@@ -8,7 +8,6 @@
 | phone          | integer   | not null, unique      |
 | hashedPassword | varchar   | not null              |
 | business_owner | boolean   | not null              |
-| business_id    | integer   |                       |
 | is_entity      | boolean   |                       |
 | image_Url      | varchar   |                       |
 
