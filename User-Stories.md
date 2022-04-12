@@ -15,19 +15,7 @@
     * Email address (error messages will render if fields are empty or email is invalid)
     * Password (error message will render if password is not at least 6 characters long)
     * Confirm Password (error message will render if this field does not match the 'Password' field
-    * Checkbox indicating whether or not the user is a business owner and wants to list their business. If selected, more fields will show:
-        * Name of business (error message will render if field is empty)
-        * Address of business (error message will render if field is empty)
-        * Description of business (error message will render if field is empty)
-        * List of checkboxes for services offered (error message will render if form submitted without at least one box checked):
-            * Women's Haircuts
-            * Hair Coloring 
-            * Makeup
-            * Hair Styling  
-            * Men's Haircuts
-            * Nails
-            * Waxing
-            * Spa
+    * Checkbox indicating whether or not the user is a business owner and wants to list their business
     * Once a user successfully creates an account, they will be signed in and redirected to the home page 
 * Once signed in, users will see:
     * A profile button in the top right corner with an option to sign out
@@ -42,17 +30,21 @@ If users do not have an account and do not want to create an account, they can l
 
 * A demo user login button is available on both the sign up and sign in pages
 
-## Messages
-Messages are integrated in channels, direct messages, and team messages
-* There will be a text box available on the bottom of each chat room
-* The text box's send button will be disabled until some text is entered into the box
-* All users in the chat room can view messages sent to that chat room
-* Users can hover over their own messages to view the edit and delete buttons
-* Upon pressing the edit button, a modal will show a text box with the user's message in it, allowing them to edit the message
-    * The modal will include a "Save" button that may only be pressed if the message is not empty
-    * The modal will include a "Cancel" button that may be pressed at any time
-* (BONUS) Instead of a modal, the edit button will turn the message into an editable text box.
-* (BONUS) Messages are live
+## Businesses
+
+* Business owners will see a "List Business" link on the home page. Upon clicking this link, a form will render with the following fields:
+        * Name of business (error message will render if field is empty)
+        * Address of business (error message will render if field is empty)
+        * Description of business (error message will render if field is empty)
+        * List of checkboxes for services offered (error message will render if form submitted without at least one box checked):
+            * Women's Haircuts
+            * Hair Coloring 
+            * Makeup
+            * Hair Styling  
+            * Men's Haircuts
+            * Nails
+            * Waxing
+            * Spa
 
 ## Search
 Users will be able to search for other users using a search bar
