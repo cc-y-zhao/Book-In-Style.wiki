@@ -77,13 +77,22 @@ bookings_by_business: {
 ```
 ## Reviews
 ```
---> state.modals
-modals: {
-    currentModal: {}
-    modalMount: {},
-    searchModalMount: {},
-    modalDisplay: Boolean,
-    searchDisplay: Boolean
+--> state.reviews
+reviews: {
+    reviews_by_business: {},
+    reviews_by_user: {}
+}
+
+--> state.reviews.reviews_by_business
+reviews_by_business: {
+    business_id: {},
+    business_id: {}
+}
+
+--> state.reviews.reviews_by_user
+reviews_by_user: {
+    user_id: {},
+    user_id: {}
 }
 ```
 ## Favorites
