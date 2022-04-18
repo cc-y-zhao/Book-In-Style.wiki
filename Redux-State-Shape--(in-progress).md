@@ -89,6 +89,12 @@ reviews_by_business: {
     business_id: {}
 }
 
+--> state.reviews.reviews_by_business.business_id 
+business_id: {
+    review_id: {},
+    review_id: {}
+}
+
 --> state.reviews.reviews_by_user
 reviews_by_user: {
     user_id: {},
