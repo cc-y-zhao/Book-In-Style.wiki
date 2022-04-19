@@ -103,12 +103,25 @@ reviews_by_user: {
 ```
 ## Favorites
 ```
---> state.modals
-modals: {
-    currentModal: {}
-    modalMount: {},
-    searchModalMount: {},
-    modalDisplay: Boolean,
-    searchDisplay: Boolean
+--> state.favorites
+favorites: {
+    user: {},
+    business: {},
+}
+
+--> state.favorites.user
+user: {
+    user_id: {
+        business_id: {business_name, business_cover_photo},
+        business_id: {business_name, business_cover_photo},
+    }
+}
+
+--> state.favorites.business
+business: {
+    business_id: {
+        user_id: { favorite },
+        user_id: { favorite },
+    }
 }
 ```
