@@ -114,6 +114,7 @@ user: {
     user_id: {
         business_id: {business_name, business_cover_photo},
         business_id: {business_name, business_cover_photo},
+        favorites_list: []
     }
 }
 
